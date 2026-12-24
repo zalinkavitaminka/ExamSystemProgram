@@ -1,0 +1,7 @@
+D:\Artur KAzarv\работы\Приложения visual studio\zalina\ZalinaExam\ZalinaExam\bin\Debug\ZalinaExam.exe.config
+D:\Artur KAzarv\работы\Приложения visual studio\zalina\ZalinaExam\ZalinaExam\bin\Debug\ZalinaExam.exe
+D:\Artur KAzarv\работы\Приложения visual studio\zalina\ZalinaExam\ZalinaExam\bin\Debug\ZalinaExam.pdb
+D:\Artur KAzarv\работы\Приложения visual studio\zalina\ZalinaExam\ZalinaExam\obj\Debug\ZalinaExam.csproj.AssemblyReference.cache
+D:\Artur KAzarv\работы\Приложения visual studio\zalina\ZalinaExam\ZalinaExam\obj\Debug\ZalinaExam.csproj.CoreCompileInputs.cache
+D:\Artur KAzarv\работы\Приложения visual studio\zalina\ZalinaExam\ZalinaExam\obj\Debug\ZalinaExam.exe
+D:\Artur KAzarv\работы\Приложения visual studio\zalina\ZalinaExam\ZalinaExam\obj\Debug\ZalinaExam.pdb
